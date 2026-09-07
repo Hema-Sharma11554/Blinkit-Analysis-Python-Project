@@ -98,11 +98,6 @@ Sales by Tier:
 └── README.md
 ```
 
-📌 Future Improvements
-- Add YoY growth calculation
-- Include profitability margin analysis
-- Integrate customer demographics
-- Add forecast for 2023-2024
 
 ---
 Author: Hemlata Sharma - Business Analyst Consultant
