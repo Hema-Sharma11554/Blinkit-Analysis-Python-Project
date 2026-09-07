@@ -10,6 +10,8 @@ This repository contains a Power BI / Tableau style dashboard analyzing Blinkit'
 
 ### 📊 Overview
 The dashboard provides a 360-degree view of Blinkit's e-commerce operations, tracking sales across different outlet types, sizes, locations, and item categories. It helps identify top-performing products, outlet establishments trends, and customer preferences based on fat content.
+<img width="962" height="565" alt="Image" src="https://github.com/user-attachments/assets/9de01c32-9952-419c-8731-64843bea9950" />
+
 
 ### 🔑 Key KPIs
 
